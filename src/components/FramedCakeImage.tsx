@@ -44,7 +44,7 @@ export function FramedCakeImage({
 
       {/* Sharp whole image proportionally fitted without cropping */}
       <AtelierImage
-        src={resolveSrc(src)}
+        src={src}
         alt={alt}
         eager={eager}
         fallbackTitle={fallbackTitle}
